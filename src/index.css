@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap");
+@import "react-image-gallery/styles/css/image-gallery.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* React Image Gallery Styles */
+
+body {
+}
+
+/* RTL افتراضي داخل هذا المحرر */
+.ql-rtl .ql-editor {
+  direction: rtl;
+  text-align: right;
+}
+
+/* خلي الـ placeholder يبدأ من اليمين */
+.ql-rtl .ql-editor.ql-blank::before {
+  left: auto;
+  right: 12px; /* عدّل المسافة حسب ذوقك */
+  text-align: right;
+}
+
+button.ant-btn.ant-btn-color-primary {
+  background: #0f7490 !important;
+}
+
+.no-padding-modal .ant-modal-content,
+.no-padding-modal .ant-modal-body {
+  padding: 0 !important;
+  @apply rounded-3xl;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* RTL Pagination Styles */
+.rtl-pagination .ant-pagination-item,
+.rtl-pagination .ant-pagination-prev,
+.rtl-pagination .ant-pagination-next,
+.rtl-pagination .ant-pagination-jump-prev,
+.rtl-pagination .ant-pagination-jump-next {
+  direction: rtl;
+}
+
+.rtl-pagination .ant-pagination-total-text {
+  direction: rtl;
+  text-align: right;
+}
+
+.rtl-pagination .ant-pagination-options {
+  direction: rtl;
+}
+
+.rtl-pagination .ant-pagination-options .ant-select {
+  direction: rtl;
+}
+
+/*  custom scrollbar style  for an element */
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+:root {
+  --brand: #f1771e;
+  --brand-700: #e86c12;
+  --muted: #8b97a6;
+  --line: rgba(15, 23, 42, 0.08);
+  --pill: #e9f1ff;
+  --pill-border: rgba(30, 58, 138, 0.1);
+  --ring: rgba(79, 70, 229, 0.25);
+}
+.font-cairo {
+  font-family: "Cairo", system-ui, -apple-system, Segoe UI, Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji", sans-serif;
+}
+.lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+.lift:hover {
+  transform: translateY(-2px);
+}
+.shadow-soft {
+  box-shadow: 0 10px 35px rgba(2, 6, 23, 0.08);
+}
+.shadow-press:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.12) inset;
+}
+.focus-ring:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px var(--ring);
+}
+
+body {
+  font-family: "Cairo", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "slnt" 0;
+  font-weight: 400; /* default weight */
+  line-height: 1.6;
+  color: #1a1a1a;
+  font-size: 1.6rem;
+  overflow-x: hidden;
+}
